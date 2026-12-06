@@ -1,49 +1,51 @@
-# 🩺 VitaCare — Plateforme de santé et bien-être
- 
-Application web dynamique de réservation et de gestion de services de santé et bien-être.  
-Projet ING2 — Web dynamique 2026 — ECE Paris.
- 
+# 🩺 VitaCare — Health and wellness platform
+
+A web app for booking and managing health and wellness services.
+
+ING2 Dynamic Web Development project, ECE Paris, 2026.
+
 ---
- 
-## 👥 Équipe
- 
-| Membre | Rôle principal - rendu 1|
+
+## 👥 Team
+
+| Member | Primary role for the first deliverable |
 |--------|---------------|
-| Zaki | Base de données & backend |
-| Joshua | Frontend & wireframes |
-| Thomas | Architecture & storyboard |
-| Fares | Spécifications & coordination |
- 
+| Zaki | Database and backend |
+| Joshua | Frontend and wireframes |
+| Thomas | Architecture and storyboard |
+| Fares | Specifications and coordination |
+
 ---
- 
-## 🛠️ Stack technique
- 
-- **Frontend** : React + CSS + javascript
-- **Backend** : PHP
-- **Base de données** : MySQL
+
+## 🛠️ Technology stack
+
+- **Frontend:** React, CSS, and JavaScript
+- **Backend:** PHP
+- **Database:** MySQL
+
 ---
- 
-## 📁 Structure du projet
- 
+
+## 📁 Project structure
+
 ```
 vitacare/
-├── frontend/       # Application React
-├── backend/        # API PHP
-├── database/       # Scripts SQL
-└── docs/           # Wireframes, MCD, spécifications
+├── frontend/       # React application
+├── backend/        # PHP API
+├── database/       # SQL scripts
+└── docs/           # Wireframes, conceptual data model, specifications
 ```
- 
+
 ---
- 
+
 ## 🚀 Installation
- 
-> Instructions à venir une fois le projet finalisé.
- 
+
+> Installation instructions will be added when the project is complete.
+
 ---
- 
+
 ## 📅 Deadlines
- 
-| Livrable | Date |
+
+| Deliverable | Date |
 |----------|------|
-| Conception & justification technique | Jeudi 28 mai 2026 |
-| Projet final | Dimanche 31 mai 2026 |
+| Design and rationale for technical choices | Thursday, May 28, 2026 |
+| Final project | Sunday, May 31, 2026 |
